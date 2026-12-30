@@ -8,6 +8,8 @@ Start with the notebook for each lab. It contains the coursework instructions, m
 
 Labs 3, 4 and 6 are grouped in [Linear Regression, Logistic Regression and Multilayer Perceptrons](linear-logistic-regression-and-mlps/README.md).
 
+Click a lab name for its overview, implementation details, and instructions for running the notebook.
+
 | Lab | Notebook | Written answers |
 | --- | --- | --- |
 | [3 · Linear regression](linear-logistic-regression-and-mlps/linear-regression/README.md) | [Open notebook](linear-logistic-regression-and-mlps/linear-regression/lab_03_linear_regression.ipynb) | [Answers to lab questions](linear-logistic-regression-and-mlps/linear-regression/linear-regression-report.pdf) |
@@ -22,8 +24,6 @@ Install the Python dependencies in a virtual environment from the repository roo
 ```bash
 pip install -r requirements.txt
 ```
-
-The individual project READMEs outline the data and additional setup required to run each experiment.
 
 ## Folder structure
 
