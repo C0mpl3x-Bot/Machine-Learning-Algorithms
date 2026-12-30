@@ -1,0 +1,9 @@
+# Direct dependencies inferred from source; validate compatible versions in your environment.
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+torch
+jupyter
